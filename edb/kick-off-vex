@@ -5,7 +5,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
 
-    <title>PK21 EDB: Infoveranstaltung für verantwortliche Fachkräfte</title>
+    <title>PK21 EDB: Valid-Kick-off für Validierungsexpertinnen und -experten</title>
     <script src="../lib/slides.js" defer></script>
   </head>
 
@@ -20,7 +20,7 @@
         <section data-markdown>
           <textarea data-template>
             <!-- .slide: class="title-layout" -->
-            # Infoveranstaltung<br>für verantwortliche Fachkräfte
+            # Valid-Kick-off<br>für Validierungsexpert/innen
 
             <div class="title-content">
 
@@ -31,16 +31,17 @@
             ---
 
             <!-- .slide: class="content-layout" -->
-            <p class="eyebrow">Vorstellung</p>
+            <p class="eyebrow">Validierung</p>
 
-            ## Die wichtigsten Punkte im Überblick.
+            ## Warum wir Aufgabenstellungen validieren.
 
             <div class="slide-content">
+              <p class="lead">Kurz: <strong>Alle Kandidierenden sollen möglichst die gleichen Chancen und Rahmenbedingungen erhalten.</strong> Vielen Dank, dass Du bei der Validierung mithilfst!</p>
               <ul class="key-points">
-                <li class="fragment"><h3>Ein echtes Projekt aus dem Arbeitsumfeld</h3><p>Die verantwortliche Fachkraft formuliert einen praktischen Auftrag, den die kandidierende Person erfüllt.</p></li>
-                <li class="fragment"><h3>10 Arbeitstage für die IPA</h3><p>6 bis 7 Tage Umsetzung und 3 bis 4 Tage Dokumentation; am Stück oder verteilt über maximal 2 Monate</p></li>
-                <li class="fragment"><h3>Begleitung durch ein Expertenteam</h3><p>Zwei Besuche während der Umsetzung und ein dritter für Präsentation und Fachgespräch.</p></li>
-                <li class="fragment"><h3>Aufgabe und Bewertung in PkOrg</h3><p>Aufgabe definieren, Validierungsfeedback bearbeiten, Beobachtungen festhalten und die Bewertung fristgerecht signieren.</p></li>
+                <li class="fragment"><h3>Gleicher Aufwand</h3><p>Alle müssen in den 10 Arbeitstagen etwa gleich viel leisten.</p></li>
+                <li class="fragment"><h3>Bekannte Vorkenntnisse</h3><p>Die Vorkenntnisse sind bekannt und in der Aufgabe berücksichtigt.</p></li>
+                <li class="fragment"><h3>Vorarbeiten vorhanden</h3><p>Alle Vorarbeiten stehen beim Start der IPA zur Verfügung.</p></li>
+                <li class="fragment"><h3>Verständlich formuliert</h3><p>Die Aufgabenstellung ist für alle verständlich, auch bei Unstimmigkeiten und Rekursen.</p></li>
               </ul>
             </div>
 
@@ -49,27 +50,20 @@
             <!-- .slide: class="content-layout no-print" -->
             <p class="eyebrow">Vorstellung</p>
 
-            ## Die PK21 begleitet Dich und Deine kandidierende Person.
+            ## Das Valid-Team EDB.
 
             <div class="slide-content">
-              <p class="lead">Die PK21 organisiert die <strong>Validierung und Durchführung der IPA</strong> sowie die <strong>Ausstellung des EFZ</strong>. Als verantwortliche Fachkraft bist Du die zentrale Ansprechperson im Betrieb.</p>
+              <p class="lead">EDB führt 2027 das <strong>erste Qualifikationsverfahren</strong> durch. Wir bauen auf den Erfahrungen der Mediamatik auf und passen sie an das neue Berufsbild an.</p>
               <div class="people-list fragment">
                 <div>
-                  <img src="./assets/vivienne.png" alt="Vivienne" />
-                  <strong>Vivienne Merz</strong>Präsidentin
-                </div>
-                <div>
-                  <img src="./assets/claudia.png" alt="Claudia" />
-                  <strong>Claudia Bartholet</strong>Aktuarin
+                  <img src="./assets/barbara.png" alt="Barbara" />
+                  <strong>Barbara Bisko</strong>Chefexpertin Validierung EDB
                 </div>
                 <div>
                   <img src="./assets/robin.png" alt="Robin" />
                   <strong>Robin Bühler</strong>Chefexperte EDB
                 </div>
-                <div>
-                  <img src="./assets/barbara.png" alt="Barbara" />
-                  <strong>Barbara Bisko</strong>Chefexpertin Validierung EDB
-                </div>
+                <!-- TODO: Validierungsexpert/innen EDB ergänzen -->
               </div>
             </div>
 
@@ -78,22 +72,22 @@
             <!-- .slide: class="content-layout" -->
             <p class="eyebrow">Rollen</p>
 
-            ## Die Rollen im Rahmen der IPA
+            ## Wer in der Validierung was macht.
 
             <div class="slide-content">
               <div class="image-text">
                 <div>
                   <dl>
-                    <dt><strong>BB</strong> Berufsbildner/in</dt>
-                    <dt><strong>KAND</strong> Kandidierende Person</dt>
-                    <dt><strong>CEX</strong> Chefexperte</dt>
-                    <dd></dd>
+                    <dt><strong>VEX</strong> Validierungsexpert/in</dt>
+                    <dd>Prüft die Aufgabenstellung auf Umfang, Komplexität und Bewertbarkeit, kommuniziert mit der VF und gibt die IPA frei.</dd>
                     <dt><strong>VF</strong> Verantwortliche Fachkraft</dt>
-                    <dd>Formuliert den Auftrag, begleitet die Arbeit im Betrieb und hält Beobachtungen fest.</dd>
-                    <dt><strong>HEX / NEX</strong> Haupt- und Nebenexperte</dt>
-                    <dd>Begleiten die IPA aus Sicht des Expertenteams und wirken an der Bewertung mit.</dd>
-                    <dt><strong>VEX</strong> Validierungsexperte</dt>
-                    <dd>Prüfung der Aufgabenstellung</dd>
+                    <dd>Verfasst die Aufgabenstellung und überarbeitet sie aufgrund Deiner Rückmeldungen.</dd>
+                    <dt><strong>KAND</strong> Kandidierende Person</dt>
+                    <dd>Muss mit der Aufgabe einverstanden sein und signiert sie.</dd>
+                    <dt><strong>HEX / NEX</strong> Haupt- und Nebenexpert/in</dt>
+                    <dd>Der HEX beurteilt die Bewertbarkeit und muss die Aufgabenstellung später vertreten können.</dd>
+                    <dt><strong>CEX / CVEX</strong> Chefexperte / Chefexpertin Validierung</dt>
+                    <dd>Anlaufstelle bei Mehraufwand, Eskalationen und Verschiebungen.</dd>
                   </dl>
                 </div>
                 <figure style="width: 500px; max-width: 100%;">
@@ -114,10 +108,10 @@
               <div class="image-text"><!-- .element style="grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);" -->
                 <div>
                   <ol class="agenda-list">
-                    <li class="fragment"><h3>Vor dem Start</h3><p>Registrierung, Planung, Eingabe und Validierung der IPA</p></li>
-                    <li class="fragment"><h3>Während der Durchführung</h3><p>Tägliche Arbeit, Besuche, Dokumentieren und Protokollieren</p></li>
-                    <li class="fragment"><h3>Nach der Abgabe</h3><p>Präsentation und Fachgespräch</p></li>
-                    <li class="fragment"><h3>Bewertung</h3><p>Bewertung und weitere Schritte</p></li>
+                    <li class="fragment"><h3>Rahmen und Termine</h3><p>Startblöcke, Ablauf der Validierung, Valid-Workshops, Handbuch und Bewertungsraster</p></li>
+                    <li class="fragment"><h3>Aufgabenstellung prüfen</h3><p>Inhalte, Beispiele aus der Mediamatik, Individualkriterien und Checkliste</p></li>
+                    <li class="fragment"><h3>Validieren in PkOrg</h3><p>Valid-Dialog, History, Hinweise und Demonstration</p></li>
+                    <li class="fragment"><h3>Aufwand und Austausch</h3><p>Verrechnung, Erfahrungen und nächste Termine</p></li>
                   </ol>
                 </div>
                 <figure style="width: 400px; max-width: 100%;">
@@ -132,184 +126,33 @@
             <!-- .slide: class="title-layout section-layout" -->
             <span class="section-number" aria-hidden="true">01</span>
 
-            # Vor der IPA
+            # Rahmen und Termine
 
             <div class="title-content">
 
-              Registrierung, Themenwahl und Grobplanung
+              Startblöcke, Ablauf, Valid-Workshops, Handbuch und Bewertungsraster
 
             </div>
 
             ---
 
             <!-- .slide: class="content-layout" -->
-            <p class="eyebrow">Ablauf</p>
+            <p class="eyebrow">Startblöcke</p>
 
-            ## Die Schritte bis zum Start.
-
-            <div class="slide-content">
-              <ol class="timeline">
-                <li><h3>Registrierung (ab 25.11.)</h3><p>Einladung durch den/die BB, um Dich auf der Prüfungsplattform zu registrieren.</p></li>
-                <li class="fragment"><h3>Grobplanung (bis 31.12.)</h3><p>Du gibst zusammen mit der KAND die Grobbeschreibung und den Startblock ein.</p></li>
-                <li class="fragment"><h3>Aufgabenstellung (bis 1 Monat vor dem Start)</h3><p>Detaillierte Aufgabenstellung ausarbeiten und auf der Prüfungsplattform eingeben.</p></li>
-                <li class="fragment"><h3>Validierung und Freigabe (bis 3-5 Tage vor dem Start)</h3><p>Der/die VEX gibt die IPA zur Umsetzung frei.</p></li>
-              </ol>
-              <aside class="callout">Plane rückwärts vom IPA-Start und bearbeite Rückmeldungen zeitnah.</aside>
-            </div>
-
-            ---
-
-            <!-- .slide: class="content-layout" -->
-            <p class="eyebrow">Aufgaben</p>
-
-            ## Was vor dem Start ansteht.
-
-            <div class="slide-content icon-list">
-              <div class="icon-list-item fragment">
-                <img src="../lib/assets/icons/business/fingerprint.svg" alt="Registrierung">
-                <div>
-                  <h3>Registrieren</h3>
-                  <p>Ab dem <strong>25. November</strong> registriert sich die KAND auf <a href="https://pkorg.ch">PkOrg</a>, lädt den/die BB ein, der/die wiederum Dich als VF einlädt.</p>
-                </div>
-              </div>
-              <div class="icon-list-item fragment">
-                <img src="../lib/assets/icons/education/book-1.svg" alt="Dokumente lesen">
-                <div>
-                  <h3>Dokumente lesen</h3>
-                  <p>Lies das aktuelle <strong>IPA-Handbuch</strong> und <strong>Bewertungsformular</strong> auf <a href="https://pk21.ch">pk21.ch</a>. Die Anforderungen sind Grundlage für Aufgabe und Bewertung.</p>
-                </div>
-              </div>
-              <div class="icon-list-item fragment">
-                <img src="../lib/assets/icons/education/creativity.svg" alt="Austauschen">
-                <div>
-                  <h3>Ideen prüfen</h3>
-                  <p>Prüfe Ressourcen, Zugänge und Zeitfenster im Betrieb. Prüfe die Machbarkeit innerhalb der <strong>10 Arbeitstage</strong>.</p>
-                </div>
-              </div>
-              <div class="icon-list-item fragment">
-                <img src="../lib/assets/icons/education/laptop.svg" alt="Arbeitsumgebung vorbereiten">
-                <div>
-                  <h3>Grobplanung erfassen</h3>
-                  <p>Bis <strong>31. Dezember</strong> den Startblock, die Dauer, den Modus, den IPA-Titel und den Grobbeschrieb in PkOrg erfassen und mit die KAND signieren.</p>
-                </div>
-              </div>
-              <div class="icon-list-item fragment">
-                <img src="../lib/assets/icons/building/engineer.svg" alt="Vorbereitung">
-                <div>
-                  <h3>Aufgabenstellung ausarbeiten</h3>
-                  <p>Arbeite die detaillierte Aufgabenstellung aus, nimm am Workshop teil und gib sie bis <strong>spätestens 1 Monat vor dem Start</strong> zur Validierung frei.</p>
-                </div>
-              </div>
-              <div class="icon-list-item fragment">
-                <img src="../lib/assets/icons/education/alarm.svg" alt="Vorbereitung">
-                <div>
-                  <h3>Rechtzeitig beginnen</h3>
-                  <p>Die KAND muss <strong>zum deklarierten Starttermin</strong> mit der Umsetzung beginnen.</p>
-                </div>
-              </div>
-            </div>
-
-            ---
-
-            <!-- .slide: class="content-layout" -->
-            <p class="eyebrow">Aufgaben</p>
-
-            ## Ein geeignetes IPA-Thema finden.
-
-            <div class="slide-content">
-              <div class="two-cols">
-                <div>
-                  <h3>aus dem Berufsalltag</h3>
-                  <ul>
-                    <li>Daten verarbeiten und analysieren</li>
-                    <li>Evaluation von Schnittstellen</li>
-                    <li>Prozesse entwickeln, optimieren, vereinfachen und digitalisieren</li>
-                    <li>Schulungen entwickeln und durchführen</li>
-                    <li>...</li>
-                  </ul>
-                </div>
-                <div class="fragment">
-                  <h3>zur KAND passend</h3>
-                  <ul>
-                    <li>Stärken und Bekanntes berücksichtigen</li>
-                    <li>Aufbauend auf bisherigen oder aktuell laufenden Projekten</li>
-                    <li>Etwas, was für die KAND nicht komplett neu ist</li>
-                    <li>Etwas, was den Berufsalltag der KAND betrifft</li>
-                    <li>...</li>
-                  </ul>
-                </div>
-              </div>
-              <div class="fragment">
-                <h3>was nicht passt</h3>
-                <div class="two-cols">
-                  <div>
-                    <ul>
-                      <li>Durch die KAND formulierte Aufgabenstellungen</li>
-                      <li>Fiktive Themen</li>
-                      <li>Unbekannte Produkte und Methoden</li>
-                    </ul>
-                  </div>
-                  <div>
-                    <ul>
-                      <li>Zu einfache oder zu komplexe Themen</li>
-                      <li>Zu grosser Umfang für 6 bis 7 Umsetzungstage</li>
-                      <li>Unklare oder nicht objektiv bewertbare Erwartungen</li>
-                    </ul>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            ---
-
-            <!-- .slide: class="content-layout" -->
-            <p class="eyebrow">Aufgaben</p>
-
-            ## Wie die Grobplanung erfasst werden kann. (1/2)
+            ## Die Startblöcke 2027.
 
             <div class="slide-content">
               <div class="image-text">
                 <div>
-                  <ol>
-                    <li>Der/die Berufsbildner/in lädt Dich ein.</li>
-                    <li>Klicke auf den Link in der Einladungs-E-Mail.</li>
-                    <li>Registriere Dich auf der Prüfungsplattform.</li>
-                    <li>Öffne den Prozessschritt «Planung», um die Erfassung zu starten.</li>
-                  </ol>
-                  <aside class="callout" style="margin-block-start: 1em">Berufsbildner/innen können gleichzeitig auch verantwortliche Fachkräfte sein.</aside>
-                </div>
-                <figure style="width: 500px; max-width: 100%;">
-                  <img src="./assets/pkorg_vf_planung.png" width="768" height="432" style="height: 400px;" alt="Symbolbild">
-                  <figcaption>Screenshot von PkOrg</figcaption>
-                </figure>
-              </div>
-            </div>
-
-            ---
-
-            <!-- .slide: class="content-layout" -->
-            <p class="eyebrow">Aufgaben</p>
-
-            ## Wie die Grobplanung erfasst werden kann. (2/2)
-
-            <div class="slide-content">
-              <div class="image-text">
-                <div>
-                  <ol start="5">
-                    <li>Wähle den Startblock aus, in dem der erste Arbeitstag liegen muss.</li>
-                    <li>Wähle die Durchführungsart.</li>
-                    <li>Gib den Thementitel und die Themenbeschreibung ein.</li>
-                    <li>Fülle die restlichen erforderlichen Felder aus und signiere die Eingabe.</li>
-                    <li>Die KAND muss die Eingabe prüfen und bestätigen.</li>
-                  </ol>
-                  <aside class="callout" style="margin-block-start: 1em">Für die Startblöcke gibt es Kontingente.</aside>
-                </div>
-                <figure style="width: 500px; max-width: 100%;" class="fragment">
                   <ul>
-                    <li>An Wochenenden und Feiertagen darf nicht gestartet oder an der IPA gearbeitet werden.</li>
-                    <li>Schule unterbricht die Arbeit an der IPA ebenfalls.</li>
+                    <li>Der <strong>Startzeitpunkt</strong> muss im gewählten Startblock liegen.</li>
+                    <li class="fragment">Das <strong>Ende</strong> liegt maximal zwei Monate nach dem Start, <strong>spätestens am 01.06.2027</strong>.</li>
+                    <li class="fragment">An Wochenenden und Feiertagen wird weder gestartet noch an der IPA gearbeitet. Schultage unterbrechen die IPA.</li>
+                    <li class="fragment">Die Aufgabenstellung muss <strong>1 Monat vor dem Start</strong> eingereicht sein. Damit beginnt Deine Validierung.</li>
                   </ul>
-                  <table style="margin-block-start: 1em; font-size: 1rem;">
+                </div>
+                <figure style="width: 560px; max-width: 100%;">
+                  <table style="font-size: 1rem;">
                     <thead>
                       <tr>
                         <th>Startblock</th>
@@ -317,6 +160,7 @@
                         <th>Ende</th>
                         <th>Kontingent</th>
                         <th>Späteste Abgabe</th>
+                        <th>Validierung ab ca.*</th>
                       </tr>
                     </thead>
                     <tbody>
@@ -326,6 +170,7 @@
                         <td>28.02.27</td>
                         <td>8</td>
                         <td>29.04.27</td>
+                        <td>15.01.27</td>
                       </tr>
                       <tr>
                         <td>Block 2</td>
@@ -333,6 +178,7 @@
                         <td>14.03.27</td>
                         <td>10</td>
                         <td>13.05.27</td>
+                        <td>01.02.27</td>
                       </tr>
                       <tr>
                         <td>Block 3</td>
@@ -340,6 +186,7 @@
                         <td>28.03.27</td>
                         <td>8</td>
                         <td>27.05.27</td>
+                        <td>15.02.27</td>
                       </tr>
                       <tr>
                         <td>Block 4</td>
@@ -347,6 +194,7 @@
                         <td>11.04.27</td>
                         <td>6</td>
                         <td style="font-weight: bold;">01.06.27</td>
+                        <td>28.02.27</td>
                       </tr>
                       <tr>
                         <td>Block 5</td>
@@ -354,10 +202,11 @@
                         <td>25.04.27</td>
                         <td>4</td>
                         <td style="font-weight: bold;">01.06.27</td>
+                        <td>12.03.27</td>
                       </tr>
                     </tbody>
                   </table>
-                  <figcaption>Startblöcke 2027</figcaption>
+                  <figcaption>Startblöcke 2027, max. 36 IPA. *Bei Start am ersten Tag des Blocks.</figcaption>
                 </figure>
               </div>
             </div>
@@ -365,26 +214,58 @@
             ---
 
             <!-- .slide: class="content-layout" -->
-            <p class="eyebrow">Aufgaben</p>
+            <p class="eyebrow">Ablauf</p>
 
-            ## Was bei der Aufgabenstellung wichtig ist. (1/3)
+            ## Die Schritte bis zur Freigabe.
 
             <div class="slide-content">
-              <div class="image-text"><!-- .element style="grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);" -->
+              <ol class="timeline">
+                <li><h3>Einreichen (1 Monat vor dem Start)</h3><p>Die VF hat die Aufgabenstellung eingereicht und zusammen mit der KAND signiert.</p></li>
+                <li class="fragment"><h3>Kontakt und Überblick</h3><p>Du begrüsst die VF im Valid-Dialog und verschaffst Dir einen ersten Überblick.</p></li>
+                <li class="fragment"><h3>Feedback und Anpassungen</h3><p>Du forderst Schärfungen ein, die VF überarbeitet und signiert erneut. Den HEX beziehst Du mit ein und holst sein OK ein.</p></li>
+                <li class="fragment"><h3>Freigabe (3 bis 5 Tage vor dem Start)</h3><p>Du gibst die IPA zur Umsetzung frei.</p></li>
+              </ol>
+              <aside class="callout fragment">Ist die Aufgabe kurz vor dem Start noch nicht klar, fordert Ihr bei der CEX eine Verschiebung an.</aside>
+            </div>
+
+            ---
+
+            <!-- .slide: class="content-layout" -->
+            <p class="eyebrow">Valid-Workshops</p>
+
+            ## Die Termine der Valid-Workshops.
+
+            <div class="slide-content">
+              <!-- TODO: Daten, Uhrzeiten und eingeteilte VEX ergänzen -->
+              <ul class="key-points">
+                <li class="fragment"><h3>[Wochentag], [TT.MM.2027]</h3><p>Eingeteilte VEX: [Namen]</p></li>
+                <li class="fragment"><h3>[Wochentag], [TT.MM.2027]</h3><p>Eingeteilte VEX: [Namen]</p></li>
+                <li class="fragment"><h3>[Wochentag], [TT.MM.2027]</h3><p>Eingeteilte VEX: [Namen]</p></li>
+              </ul>
+              <aside class="callout fragment">Start der Präsentation um [hh:mm] Uhr, Teilnahme VEX ab [hh:mm] Uhr. Danach übernehmt Ihr die Teilnehmenden in Breakout-Sessions.</aside>
+            </div>
+
+            ---
+
+            <!-- .slide: class="content-layout" -->
+            <p class="eyebrow">Valid-Workshops</p>
+
+            ## So läuft ein Workshop ab.
+
+            <div class="slide-content">
+              <div class="two-cols">
                 <div>
                   <ol class="agenda-list">
-                    <li><h3>Kriterienauswahl</h3><p>Je zwei Wahl- und Individualkriterien erfassen. Auf Messbarkeit achten und doppelte Bewertung vermeiden.</p></li>
-                    <li class="fragment"><h3>Ausgangslage</h3><p>Projektumfeld und Problemstellung beschreiben</p></li>
-                    <li class="fragment"><h3>Detaillierte Aufgabenstellung</h3><p>Ausführliche Beschreibung, ohne die Lösung vorwegzunehmen (wie Kundenauftrag)</p></li>
+                    <li class="fragment"><h3>Einführung</h3><p>Kurze Einführung durch die Chefexpertin Validierung</p></li>
+                    <li class="fragment"><h3>Zuteilung</h3><p>Die VF werden den anwesenden VEX zugeteilt.</p></li>
+                    <li class="fragment"><h3>Selbständiges Arbeiten</h3><p>Die VF arbeiten an ihrer Aufgabenstellung und tauschen sich in der Gruppe aus.</p></li>
+                    <li class="fragment"><h3>1:1-Betreuung</h3><p>Du beantwortest Fragen und gibst direktes Feedback.</p></li>
                   </ol>
                 </div>
-                <div>
-                  <ol class="agenda-list" start="4">
-                    <li class="fragment"><h3>Mittel und Methoden</h3><p>Benötigter Arbeitsplatz sowie einzusetzende Hard- und Software</p></li>
-                    <li class="fragment"><h3>Vorkenntnisse</h3><p>Ähnliche Projekte in der Vergangenheit</p></li>
-                    <li class="fragment"><h3>Vorarbeiten</h3><p>Abgrenzung von der IPA</p></li>
-                    <li class="fragment"><h3>Neue Lerninhalte</h3><p>Neue Inhalte (max. 20%)</p></li>
-                  </ol>
+                <div class="fragment">
+                  <h3>Ziel</h3>
+                  <p class="lead">Die Aufgabenstellung ist am Ende des Workshops <strong>zu 80% abgeschlossen</strong>.</p>
+                  <p>Die zu validierenden IPA werden Dir bis [TT.MM.2027] direkt in PkOrg zugeteilt.</p>
                 </div>
               </div>
             </div>
@@ -392,78 +273,48 @@
             ---
 
             <!-- .slide: class="content-layout" -->
-            <p class="eyebrow">Aufgaben</p>
+            <p class="eyebrow">Grundlagen</p>
 
-            ## Was bei der Aufgabenstellung wichtig ist. (2/3)
+            ## Handbuch und Bewertungsraster sind die Basis.
 
-            <div class="slide-content">
-              <div class="image-text">
+            <div class="slide-content icon-list">
+              <div class="icon-list-item fragment">
+                <img src="../lib/assets/icons/education/book-1.svg" alt="IPA-Handbuch">
                 <div>
-                  <ol class="agenda-list" start="8">
-                    <li><h3>Zeitrahmen der Aufgabe</h3><p>Definiere den <strong>Startzeitpunkt</strong>, der innerhalb des gewählten Startblocks liegen muss. Der <strong>Endzeitpunkt</strong> darf <strong>maximal zwei Monate</strong> nach dem Startzeitpunkt oder <strong>spätestens am 01.06.2027</strong> liegen.</p></li>
-                    <li class="fragment"><h3>Zeit</h3><p>Für die Projektarbeit sind immer 80 Stunden vorgesehen.</p></li>
-                  </ol>
+                  <h3>IPA-Handbuch QV 2027</h3>
+                  <p>Regelt Ablauf, Fristen, Rollen und die Inhalte der detaillierten Aufgabenstellung. Es steht auf <a href="https://pk21.ch">pk21.ch</a> zur Verfügung.</p>
                 </div>
-                <figure style="width: 600px; max-width: 100%;">
-                  <img src="./assets/pkorg_vf_aufgabenstellung_1.png" width="768" height="432" style="height: 400px;" alt="Symbolbild">
-                  <figcaption>Screenshot von PkOrg</figcaption>
-                </figure>
+              </div>
+              <div class="icon-list-item fragment">
+                <img src="../lib/assets/icons/education/test.svg" alt="Bewertungsraster">
+                <div>
+                  <h3>Bewertungsformular und Raster</h3>
+                  <p>Enthält alle Kriterien mit einem <strong>detaillierten Raster pro Gütestufe</strong>. Prüfe, ob sich die Aufgabe anhand dieser Kriterien objektiv bewerten lässt.</p>
+                </div>
+              </div>
+              <div class="icon-list-item fragment">
+                <img src="../lib/assets/icons/education/creativity.svg" alt="Kriterienauswahl">
+                <div>
+                  <h3>Kriterienauswahl</h3>
+                  <p>Die VF wählt <strong>je zwei Wahl- und Individualkriterien</strong>. Achte auf Messbarkeit und darauf, dass nichts doppelt bewertet wird.</p>
+                </div>
               </div>
             </div>
 
             ---
 
             <!-- .slide: class="content-layout" -->
-            <p class="eyebrow">Aufgaben</p>
+            <p class="eyebrow">Bewertungsraster</p>
 
-            ## Was bei der Aufgabenstellung wichtig ist. (3/3)
-
-            <div class="slide-content">
-              <div class="image-text">
-                <div>
-                  <ol class="agenda-list" start="10">
-                    <li><h3>Grober Soll-Zeitplan</h3><p>Schätze die benötigte Zeit für die einzelnen Lieferobjekte (im Screenshot Aufgabe / Arbeitsschritt) ein. <strong>Die KAND darf diese Planung nicht sehen.</strong></p></li>
-                    <li class="fragment"><h3>Weitere Dokumente</h3><p>Füge alle relevanten Dokumente bei, die für die Validierung oder Bearbeitung der Aufgabe notwendig sind. <strong>Denke daran, die passende Sichtbarkeit einzustellen.</strong></p></li>
-                  </ol>
-                </div>
-                <figure style="width: 600px; max-width: 100%;">
-                  <img src="./assets/pkorg_vf_aufgabenstellung_2.png" width="768" height="432" style="height: 400px;" alt="Symbolbild">
-                  <figcaption>Screenshot von PkOrg</figcaption>
-                </figure>
-              </div>
-            </div>
-
-            ---
-
-            <!-- .slide: class="content-layout" -->
-            <p class="eyebrow">Aufgaben</p>
-
-            ## Abschliessende Schritte bis zur Freigabe.
+            ## Wie die IPA-Note zustande kommt.
 
             <div class="slide-content">
-              <div class="image-text">
-                <div>
-                  <ul class="key-points">
-                    <li><h3>Signieren</h3><p>Zum Abschluss signierst Du und die KAND die Aufgabe. Die KAND bestätigt dadurch, dass sie die Aufgabe verstanden hat und mit der Umsetzung einverstanden ist.</p></li>
-                    <li><h3>Validieren</h3><p>Der/die VEX überprüft die Arbeit, weist Dich gegebenenfalls an, sie zu überarbeiten, oder gibt sie 3-5 Tage vor dem Start frei.</p></li>
-                  </ul>
-                  <img src="./assets/pkorg_vf_auge.png" width="768" height="402" style="margin-block-start: -3.8em; margin-inline-start: 1em;" class="fragment" alt="Auge">
-                </div>
-                <figure style="width: 400px; max-width: 100%;">
-                  <img src="./assets/start.jpg" width="768" height="432" style="height: 400px;" alt="Symbolbild">
-                  <figcaption>Foto von <a href="https://unsplash.com/@janoschphotos?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Janosch Jost</a> auf <a href="https://unsplash.com/photos/an-airplane-flying-over-a-field-of-tall-grass-BrPWj0kXg34?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a></figcaption>
-                </figure>
-              </div>
-            </div>
-
-            ---
-            <!-- .slide: class="title-layout section-layout no-print" -->
-            # Demonstration<br> der Prüfungsplattform
-
-            <div class="title-content">
-
-              Registrierung, Eingabe der Planung und Aufgabenstellung, Validierung
-
+              <dl class="metrics">
+                <div><dt>Ausführung und Resultat der Arbeit</dt><dd class="metric-value">50%</dd><dd>Fachkompetenz (A) sowie Projektmanagement und Arbeitsjournal (B)</dd></div>
+                <div><dt>Dokumentation der Lieferobjekte<br></dt><dd class="metric-value">20%</dd><dd>Dokumentation (C)</dd></div>
+                <div><dt>Präsentation und Fachgespräch</dt><dd class="metric-value">30%</dd><dd>Präsentation (D) und Fachgespräch (E)</dd></div>
+              </dl>
+              <aside class="callout fragment">Nur was in der Aufgabenstellung explizit gefordert ist, darf bewertet werden.</aside>
             </div>
 
             ---
@@ -471,132 +322,89 @@
             <!-- .slide: class="title-layout section-layout" -->
             <span class="section-number" aria-hidden="true">02</span>
 
-            # Während der Durchführung
+            # Aufgabenstellung prüfen
 
             <div class="title-content">
 
-              Tägliche Arbeit, Besuche, Dokumentieren und Protokollieren
+              Inhalte, Beispiele, Individualkriterien und Checkliste
 
             </div>
 
             ---
 
             <!-- .slide: class="content-layout" -->
-            <p class="eyebrow">Ablauf</p>
+            <p class="eyebrow">Aufgabenstellung</p>
 
-            ## Die Schritte bis zur Abgabe.
-
-            <div class="slide-content">
-              <ol class="timeline fragment" data-fragment-index="1">
-                <li><h3>Beginn</h3><p>Die KAND beginnt mit der Umsetzung zum festgelegten Startzeitpunkt, <strong>nicht früher.</strong></p></li>
-                <li class="fragment" data-fragment-index="2"><h3>Erstbesuch (max. 1h)</h3><p>Der HEX und der NEX besuchen Dich und die KAND. Die KAND stellt die <strong>Planung und erste Ergebnisse</strong> vor. Allfällige Fragen werden geklärt.</p></li>
-                <li class="fragment" data-fragment-index="3"><h3>Zwischenbesuch (max. 1h)</h3><p>Der HEX und der NEX besuchen Dich und die KAND erneut, um den Fortschritt zu überprüfen. Es werden weitere <strong>Zwischenergebnisse</strong> vorgestellt und Lieferobjekte besprochen.</p></li>
-                <li class="fragment" data-fragment-index="4"><h3>Abgabe</h3><p>Die KAND gibt die Lieferobjekte fristgerecht <strong>am 10. Tag bis 18:00 Uhr</strong> auf PkOrg ab.</p></li>
-              </ol>
-              <aside class="callout fragment">Während der Durchführung hältst Du Ereignisse und Hilfestellungen in einem Beobachtungsprotokoll fest.</aside>
-            </div>
-
-            ---
-
-            <!-- .slide: class="content-layout" -->
-            <p class="eyebrow">Aufgaben</p>
-
-            ## Was Du während der Durchführung beachtest.
+            ## Wichtige Bemerkungen.
 
             <div class="slide-content">
-              <div class="icon-list">
-                <div class="icon-list-item fragment">
-                  <img src="../lib/assets/icons/government/law.svg" alt="Hilfestellungen">
-                  <div>
-                    <h3>Hilfestellungen</h3>
-                    <p>Sei für die KAND da und <strong>hilf bei Fragen oder Problemen</strong>, soweit Du es bei einer ausgebildeten Fachperson für richtig hältst.</p>
-                  </div>
-                </div>
-                <div class="icon-list-item fragment">
-                  <img src="../lib/assets/icons/business/binoculars.svg" alt="Beobachtungsprotokoll">
-                  <div>
-                    <h3>Beobachtungsprotokoll führen</h3>
-                    <p><strong>Führe ein Beobachtungsprotokoll</strong> über den Verlauf der Durchführung, um Ereignisse und Hilfestellungen sowie deren Zeitpunkt festzuhalten.</p>
-                  </div>
-                </div>
-              </div>
-              <figure style="display: flex; flex-direction: column; align-items: center;">
-                <img src="./assets/workspace.webp" style="margin: 0 auto; height: 280px" alt="Symbolbild">
-                <figcaption style="text-align: center;">Generiert mit GPT Image 2.5 Sunburst</figcaption>
-              </figure>
-            </div>
-
-            ---
-
-            <!-- .slide: class="content-layout" -->
-            <p class="eyebrow">Generative Assistenzsysteme</p>
-
-            ## Einsatz von generierten Inhalten
-
-            <div class="slide-content">
-              <div class="image-text">
+              <div class="two-cols">
                 <div>
+                  <h3>Grundsätze</h3>
                   <ul>
-                    <li>Hilfen durch künstliche Intelligenz dürfen verwendet werden, sofern sie in der detaillierten Aufgabenstellung unter «Mittel und Methoden» oder durch die KAND im Arbeitsjournal als Fremdleistung aufgeführt werden.</li>
-                    <li>Generierte Inhalte müssen klar gekennzeichnet und nachvollziehbar belegt werden, zum Beispiel im Quellenverzeichnis oder in Fussnoten.</li>
-                    <li><strong>Die nicht deklarierte oder unreflektierte Nutzung generierter Inhalte führt zu Punktabzug.</strong></li>
+                    <li>Die VF formuliert die Aufgabe, <strong>nicht die KAND</strong>.</li>
+                    <li>Die KAND muss mit der Aufgabe einverstanden sein.</li>
+                    <li>Ein echtes Projekt aus dem Arbeitsumfeld, <strong>keine fiktive Aufgabe</strong>.</li>
+                    <li>Keine Mitsprache von externen Stellen während der IPA.</li>
                   </ul>
                 </div>
-                <figure style="width: 500px; max-width: 100%;">
-                  <img src="./assets/directions.jpg" width="768" height="432" style="height: 500px; margin-block-start: -5rem" alt="Symbolbild">
-                  <figcaption>Foto von <a href="https://unsplash.com/@jan_huber?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Jan Huber</a> auf <a href="https://unsplash.com/photos/silhouette-of-trees-during-sunset-4MDXq_aqHY4?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a></figcaption>
-                </figure>
+                <div class="fragment">
+                  <h3>Für die Validierung wichtig</h3>
+                  <ul>
+                    <li>Konkrete und vollständige Formulierungen</li>
+                    <li>Objektiv bewertbare Vorgaben</li>
+                    <li>Klare Lieferobjekte mit Qualitätsmerkmalen</li>
+                  </ul>
+                </div>
               </div>
             </div>
 
             ---
 
-            <!-- .slide: class="title-layout section-layout" -->
-            <span class="section-number" aria-hidden="true">03</span>
-
-            # Nach der Abgabe
-
-            <div class="title-content">
-
-              Präsentation und Fachgespräch
-
-            </div>
-
-            ---
-
             <!-- .slide: class="content-layout" -->
-            <p class="eyebrow">Ablauf</p>
+            <p class="eyebrow">Aufgabenstellung</p>
 
-            ## Die letzten Meter bis ins Ziel.
+            ## Was die detaillierte Aufgabenstellung enthält. (1/2)
 
             <div class="slide-content">
-              <ol class="timeline fragment" data-fragment-index="1">
-                <li><h3>Bewertung</h3><p>Nach der Abgabe <strong>bewertest Du die Arbeit</strong> anhand der festgelegten Kriterien auf der Prüfungsplattform.</p></li>
-                <li class="fragment" data-fragment-index="2"><h3>Präsentation und Fachgespräch (ca. 1h)</h3><p>Die <strong>KAND präsentiert</strong> ihre Ergebnisse vor Dir, dem HEX und dem NEX. Im <strong>Fachgespräch leitet das Expertenteam</strong> die Diskussion mit der KAND.</p></li>
-                <li class="fragment" data-fragment-index="3"><h3>Notenvorschlag (ca. 1h)</h3><p>Nach der Präsentation und dem Fachgespräch wird die KAND verabschiedet und gemeinsam wird der Notenvorschlag erarbeitet.</p></li>
-                <li class="fragment" data-fragment-index="4"><h3>Ziellinie 🏁</h3><p>Das Ziel ist erreicht. Ende Juni werden die Ergebnisse bekannt gegeben. <strong>Die Noten und die Bewertung sind bis dahin vertraulich.</strong></p></li>
-              </ol>
-              <aside class="callout fragment" data-fragment-index="2">Während der Präsentation und des Fachgesprächs hörst Du zu und beobachtest den Ablauf.</aside>
+              <div class="image-text"><!-- .element style="grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);" -->
+                <div>
+                  <ol class="agenda-list">
+                    <li><h3>Kriterienauswahl</h3><p>Je zwei Wahl- und Individualkriterien, ohne Mehrfachbewertung</p></li>
+                    <li class="fragment"><h3>Ausgangslage</h3><p>Projektumfeld und Problemstellung</p></li>
+                    <li class="fragment"><h3>Detaillierte Aufgabenstellung</h3><p>Ausführlich wie ein Kundenauftrag, ohne die Lösung vorwegzunehmen</p></li>
+                  </ol>
+                </div>
+                <div>
+                  <ol class="agenda-list" start="4">
+                    <li class="fragment"><h3>Mittel und Methoden</h3><p>Arbeitsplatz, Hard- und Software, auch KI-Hilfsmittel</p></li>
+                    <li class="fragment"><h3>Vorkenntnisse</h3><p>Ähnliche Projekte in der Vergangenheit</p></li>
+                    <li class="fragment"><h3>Vorarbeiten</h3><p>Klare Abgrenzung zu den 10 IPA-Tagen</p></li>
+                    <li class="fragment"><h3>Neue Lerninhalte</h3><p>Maximal 20%</p></li>
+                  </ol>
+                </div>
+              </div>
             </div>
 
             ---
 
             <!-- .slide: class="content-layout" -->
-            <p class="eyebrow">Bewertung</p>
+            <p class="eyebrow">Aufgabenstellung</p>
 
-            ## Bewertung auf der Prüfungsplattform eintragen.
+            ## Was die detaillierte Aufgabenstellung enthält. (2/2)
 
             <div class="slide-content">
               <div class="image-text">
                 <div>
-                  <ol class="agenda-list">
-                    <li><h3>Gütestufe festlegen</h3><p>Lege die Gütestufe der einzelnen Kriterien fest. Ermittle, wie viele Punkte die Arbeit in den jeweiligen Kategorien erreicht.</p></li>
-                    <li class="fragment"><h3>Bemerkung eintragen</h3><p>Trage als Bemerkung ein, weshalb und wie oder wo die einzelnen Punkte erfüllt wurden.</p></li>
-                    <li class="fragment"><h3>Bewertung abschliessen</h3><p>Signiere Deine Bewertung bis spätestens 7 Tage nach der Abgabe.</p></li>
+                  <ol class="agenda-list" start="8">
+                    <li><h3>Zeitrahmen</h3><p>Start im Startblock, Ende max. zwei Monate später oder spätestens am 01.06.2027. Schultage, Feiertage und einen allfälligen Nachteilsausgleich prüfen.</p></li>
+                    <li class="fragment"><h3>Zeit</h3><p>Immer 80 Stunden: 6 bis 7 Tage Umsetzung, 3 bis 4 Tage Dokumentation</p></li>
+                    <li class="fragment"><h3>Grober Soll-Zeitplan</h3><p>Einschätzung der VF pro Lieferobjekt. <strong>Für die KAND nicht sichtbar.</strong></p></li>
+                    <li class="fragment"><h3>Weitere Dokumente</h3><p>Alles, was für Validierung oder Umsetzung nötig ist, mit passender Sichtbarkeit</p></li>
                   </ol>
                 </div>
                 <figure style="width: 600px; max-width: 100%;">
-                  <img src="./assets/pkorg_vf_bewertung.png" width="768" height="432" style="height: 400px;" alt="Symbolbild">
+                  <img src="./assets/pkorg_vf_aufgabenstellung_1.png" width="768" height="432" style="height: 400px;" alt="Screenshot der Aufgabenstellung in PkOrg">
                   <figcaption>Screenshot von PkOrg</figcaption>
                 </figure>
               </div>
@@ -605,22 +413,248 @@
             ---
 
             <!-- .slide: class="content-layout" -->
-            <p class="eyebrow">Präsentation und Fachgespräch</p>
+            <p class="eyebrow">Aufgabenstellung</p>
 
-            ## Wie die Präsentation verläuft.
+            ## Die Aufgabe ist ein Briefing.
+
+            <div class="slide-content">
+              <p class="lead">Die Aufgabenstellung ist wie ein <strong>detailliertes Briefing an eine externe Firma</strong>: Welche Lieferobjekte sind in welcher Qualität zu erarbeiten?</p>
+              <ol class="timeline fragment">
+                <li><h3>Was ist vorhanden?</h3><p>Ausgangslage, Daten, Systeme und Vorarbeiten</p></li>
+                <li><h3>Was soll gemacht werden?</h3><p>Die Arbeit in Teilaspekte gliedern, idealerweise über verschiedene Handlungskompetenzbereiche</p></li>
+                <li><h3>Was muss geliefert werden?</h3><p>Lieferobjekte mit Eigenschaften, die einzeln bewertet werden können</p></li>
+              </ol>
+              <aside class="callout fragment">Nur was explizit gefordert ist, darf bewertet werden. Was ein Individualkriterium prüft, muss in der Aufgabe beschrieben sein.</aside>
+            </div>
+
+            ---
+
+            <!-- .slide: class="content-layout" -->
+            <p class="eyebrow">Beispiele Aufgabenstellung MED</p>
+
+            ## Gute und schlechte Formulierungen aus der Mediamatik.
+
+            <div class="slide-content">
+              <table style="width: 100%; font-size: 0.85em; line-height: 1.2;">
+                <thead>
+                  <tr>
+                    <th scope="col" style="width: 38%;">So nicht</th>
+                    <th scope="col">Besser so</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr class="fragment">
+                    <td>Der Auftrag ist die Erstellung eines Videos.</td>
+                    <td>Der Auftrag ist die Erstellung eines animierten Videos mit einer Länge zwischen 1:30 und 2:00 Minuten. Die Exporteinstellungen sind für den Upload auf YouTube optimiert.</td>
+                  </tr>
+                  <tr class="fragment">
+                    <td>Das Design ist schön.</td>
+                    <td>Die CI/CD-Vorgaben der Firma werden eingehalten. Allfällige Abweichungen werden in der Dokumentation begründet.</td>
+                  </tr>
+                  <tr class="fragment">
+                    <td>Optional kann der Kandidat die Broschüre in den weiteren Landessprachen umsetzen.</td>
+                    <td>Die Broschüre wird nur auf Deutsch umgesetzt.</td>
+                  </tr>
+                  <tr class="fragment">
+                    <td>Als Vorarbeit erstellt die Kandidatin ein Mockup.</td>
+                    <td>Die Umsetzung der Webseite basiert auf dem als Vorarbeit erstellten Mockup. Allfällige Abweichungen werden in der Dokumentation begründet.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            ---
+
+            <!-- .slide: class="content-layout" -->
+            <p class="eyebrow">Beispiele Aufgabenstellung</p>
+
+            ## Übertragen auf das digitale Business.
+
+            <div class="slide-content">
+              <table style="width: 100%; font-size: 0.85em; line-height: 1.2;">
+                <thead>
+                  <tr>
+                    <th scope="col" style="width: 38%;">So nicht</th>
+                    <th scope="col">Besser so</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr class="fragment">
+                    <td>Die KAND optimiert den Bestellprozess.</td>
+                    <td>Die KAND modelliert den heutigen Bestellprozess in BPMN 2.0, leitet mindestens drei Optimierungsmassnahmen ab und begründet sie mit Aufwand und Nutzen.</td>
+                  </tr>
+                  <tr class="fragment">
+                    <td>Das Dashboard ist übersichtlich.</td>
+                    <td>Das Dashboard zeigt die definierten Kennzahlen auf einer Seite und lässt sich nach Monat und Region filtern.</td>
+                  </tr>
+                  <tr class="fragment">
+                    <td>Optional kann die KAND die Schulung auch durchführen.</td>
+                    <td>Geliefert werden das Schulungskonzept und die Unterlagen. Die Durchführung ist nicht Teil der IPA.</td>
+                  </tr>
+                  <tr class="fragment">
+                    <td>Nach der Freigabe durch die Geschäftsleitung wird die Lösung eingeführt.</td>
+                    <td>Die KAND liefert einen Einführungsplan. Entscheid und Einführung sind nicht Teil der IPA.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            ---
+
+            <!-- .slide: class="content-layout" -->
+            <p class="eyebrow">Individualkriterien</p>
+
+            ## Individualkriterien funktionieren mit einem Zähl-System.
+
+            <div class="slide-content">
+              <div class="two-cols">
+                <div>
+                  <ul>
+                    <li>Das Kriterium listet <strong>4 bis 6 Punkte</strong> auf, die erfüllt sein müssen.</li>
+                    <li class="fragment">Die <strong>Gütestufe</strong> ergibt sich aus der Anzahl erfüllter Punkte.</li>
+                    <li class="fragment">Jeder Punkt lässt sich mit Ja oder Nein beantworten, z. B. «wurde der Aspekt in der Dokumentation genannt?»</li>
+                    <li class="fragment">Jeder Punkt muss <strong>in der Aufgabenstellung gefordert</strong> sein.</li>
+                  </ul>
+                </div>
+                <div class="fragment">
+                  <table style="width: 100%; font-size: 0.8em; line-height: 1.15;">
+                    <tbody>
+                      <tr>
+                        <th scope="row" style="width: 22%;">I1</th>
+                        <th scope="col">Variantenevaluation Schnittstelle (fiktives Beispiel)</th>
+                      </tr>
+                      <tr>
+                        <th scope="row">Punkte</th>
+                        <td>
+                          <ol>
+                            <li>Mindestens drei Varianten sind beschrieben.</li>
+                            <li>Die Bewertungskriterien sind vor der Bewertung definiert und gewichtet.</li>
+                            <li>Jede Variante ist anhand aller Kriterien bewertet.</li>
+                            <li>Die Empfehlung ist begründet und nennt Risiken.</li>
+                            <li>Die Datenflüsse der empfohlenen Variante sind als Diagramm dargestellt.</li>
+                          </ol>
+                        </td>
+                      </tr>
+                      <tr><th scope="row">Gütestufe 3</th><td>Alle 5 Punkte sind erfüllt.</td></tr>
+                      <tr><th scope="row">Gütestufe 2</th><td>4 Punkte sind erfüllt.</td></tr>
+                      <tr><th scope="row">Gütestufe 1</th><td>3 Punkte sind erfüllt.</td></tr>
+                      <tr><th scope="row">Gütestufe 0</th><td>2 oder weniger Punkte sind erfüllt.</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+
+            ---
+
+            <!-- .slide: class="content-layout" -->
+            <p class="eyebrow">Checkliste Validierung</p>
+
+            ## Die Checkliste für die Validierung. (1/2)
+
+            <div class="slide-content">
+              <h3>Inhalt und Niveau</h3>
+              <ul>
+                <li class="fragment">Können anhand der Aufgabenstellung <strong>alle dasselbe verstehen</strong>?</li>
+                <li class="fragment">Ist die Aufgabe <strong>stufengerecht</strong>? Keine reinen Konzeptarbeiten, keine Serienarbeit. Sind Umsetzung und Kopfarbeit gefordert?</li>
+                <li class="fragment">Ist die Umsetzung in <strong>6 bis 7 Tagen</strong> lösbar, mit 3 bis 4 Tagen für die Dokumentation?</li>
+                <li class="fragment"><strong>Keine Abhängigkeiten</strong> von anderen Personen, Stellen oder Freigabe-Meetings?</li>
+                <li class="fragment"><strong>Keine Bonusarbeiten</strong> wie «optional kann noch …»?</li>
+                <li class="fragment">Passen die <strong>Vorkenntnisse</strong>? Neue Lerninhalte höchstens 20%?</li>
+              </ul>
+            </div>
+
+            ---
+
+            <!-- .slide: class="content-layout" -->
+            <p class="eyebrow">Checkliste Validierung</p>
+
+            ## Die Checkliste für die Validierung. (2/2)
+
+            <div class="slide-content">
+              <h3>Bewertbarkeit und Rahmen</h3>
+              <ul>
+                <li class="fragment">Sind <strong>je zwei Wahl- und Individualkriterien</strong> gewählt, passend und ohne Mehrfachbewertung?</li>
+                <li class="fragment">Sind alle Kriterien <strong>objektiv bewertbar</strong> und in der Aufgabe gefordert?</li>
+                <li class="fragment">Sind die <strong>Vorarbeiten</strong> klar ausgewiesen und beim Start vorhanden?</li>
+                <li class="fragment">Stimmen die <strong>IPA-Tage</strong>? Start im Startblock, Ende spätestens am 01.06.2027, Schultage, Feiertage, Nachteilsausgleich?</li>
+                <li class="fragment">Ist der <strong>Soll-Zeitplan</strong> vorhanden und für die KAND unsichtbar?</li>
+                <li class="fragment">Sind <strong>KI-Hilfsmittel</strong> unter «Mittel und Methoden» deklariert?</li>
+              </ul>
+            </div>
+
+            ---
+
+            <!-- .slide: class="title-layout section-layout" -->
+            <span class="section-number" aria-hidden="true">03</span>
+
+            # Validieren in PkOrg
+
+            <div class="title-content">
+
+              Valid-Dialog, History und Hinweise
+
+            </div>
+
+            ---
+
+            <!-- .slide: class="content-layout" -->
+            <p class="eyebrow">Validierung</p>
+
+            ## Die wichtigsten Punkte für die Validierung.
+
+            <div class="slide-content icon-list">
+              <div class="icon-list-item fragment">
+                <img src="../lib/assets/icons/education/alarm.svg" alt="Termine">
+                <div>
+                  <h3>Termine im Auge behalten</h3>
+                  <p>Die Freigabe erfolgt <strong>3 bis 5 Tage vor dem Start</strong>. Wenn keine Reaktion kommt: nachhaken!</p>
+                </div>
+              </div>
+              <div class="icon-list-item fragment">
+                <img src="../lib/assets/icons/business/fingerprint.svg" alt="Kommunikation">
+                <div>
+                  <h3>Klar kommunizieren</h3>
+                  <p>Was muss bis wann gemacht werden? Besser einmal anrufen als lange E-Mails schreiben.</p>
+                </div>
+              </div>
+              <div class="icon-list-item fragment">
+                <img src="../lib/assets/icons/building/engineer.svg" alt="HEX einbeziehen">
+                <div>
+                  <h3>HEX einbeziehen</h3>
+                  <p>Der HEX bewertet die IPA und muss die Aufgabenstellung vertreten können.</p>
+                </div>
+              </div>
+              <div class="icon-list-item fragment">
+                <img src="../lib/assets/icons/government/law.svg" alt="Gut ist gut genug">
+                <div>
+                  <h3>Gut ist gut genug</h3>
+                  <p>Grundqualität sicherstellen, aber «nicht den Doktor machen». Die Valid-Phase ist keine Schulung.</p>
+                </div>
+              </div>
+            </div>
+
+            ---
+
+            <!-- .slide: class="content-layout" -->
+            <p class="eyebrow">PkOrg</p>
+
+            ## Rückmeldungen laufen über den Valid-Dialog.
 
             <div class="slide-content">
               <div class="image-text">
                 <div>
-                  <ul>
-                    <li class="fragment">Die KAND präsentiert ihre Ergebnisse <strong>15 bis 20 Minuten</strong> lang in Mundart oder Schriftsprache.</li>
-                    <li class="fragment">Es sollen Schwerpunkte auf die wichtigsten Erkenntnisse oder Probleme gesetzt und dadurch ein <strong>«Blick hinter die Kulissen»</strong> ermöglicht werden.</li>
-                    <li class="fragment">Die Präsentation ist die Show der KAND. Es sollen <strong>keine Fragen</strong> gestellt oder die KAND anderweitig unterbrochen werden.</li>
-                  </ul>
+                  <ol class="agenda-list">
+                    <li class="fragment"><h3>Begrüssen</h3><p>Starte im Valid-Dialog mit dem Textbaustein für die Begrüssung (Du-Form).</p></li>
+                    <li class="fragment"><h3>Rückmelden</h3><p>Fordere Schärfungen, Ergänzungen und Umformulierungen im Valid-Dialog ein. Die VF überarbeitet zeitnah.</p></li>
+                    <li class="fragment"><h3>History prüfen</h3><p>Keine Reaktion? Schau auch in der History nach, nicht nur im Valid-Dialog.</p></li>
+                    <li class="fragment"><h3>Freigeben</h3><p>Sind VF, KAND und HEX einverstanden, gibst Du die IPA frei.</p></li>
+                  </ol>
                 </div>
-                <figure style="width: 400px; max-width: 100%;">
-                  <img src="./assets/presentation.jpg" width="768" height="432" style="height: 400px;" alt="Symbolbild">
-                  <figcaption>Foto von <a href="https://unsplash.com/@flipsnack?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Flipsnack</a> auf <a href="https://unsplash.com/photos/a-man-giving-a-presentation-to-a-group-of-people-LUqSTRx3_Ig?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>, mit künstlicher Intelligenz bearbeitet (Krea 3, Prompt: «Can you replace the presenting person with a 20 years old woman who is standing?»).</figcaption>
+                <figure style="width: 600px; max-width: 100%;">
+                  <!-- TODO: Screenshot Valid-Dialog EDB als ./assets/pkorg_vex_valid-dialog.png ablegen -->
+                  <img src="./assets/pkorg_vex_valid-dialog.png" width="768" height="432" style="height: 400px;" alt="Screenshot des Valid-Dialogs in PkOrg">
+                  <figcaption>Screenshot von PkOrg</figcaption>
                 </figure>
               </div>
             </div>
@@ -628,24 +662,28 @@
             ---
 
             <!-- .slide: class="content-layout" -->
-            <p class="eyebrow">Präsentation und Fachgespräch</p>
+            <p class="eyebrow">PkOrg</p>
 
-            ## «Fachsimpeln» über die Arbeit.
+            ## Hinweise zur Prüfungsplattform.
 
             <div class="slide-content">
-              <div class="image-text">
-                <div>
-                  <ul>
-                    <li>Das Fachgespräch dauert zwischen <strong>30 und 40 Minuten</strong>. Dabei werden <strong>vier Themenkomplexe</strong> behandelt.</li>
-                    <li class="fragment">Es geht darum herauszufinden, ob sich mit der KAND auf <strong>professionellem Niveau über ihre Arbeit «fachsimpeln»</strong> lässt.</li>
-                    <li class="fragment"><strong>Stelle sicher, dass Du gut vorbereitet bist.</strong> Das Expertenteam führt das Gespräch. Das Expertenteam ist dankbar, wenn Du ein paar Vorschläge für Themen oder Fragen bis 7 Tage nach der Abgabe für <strong>die KAND unsichtbar</strong> in der History einträgst.</li>
-                  </ul>
-                </div>
-                <figure style="width: 400px; max-width: 100%;">
-                  <img src="./assets/conversation.jpg" width="768" height="432" style="height: 400px;" alt="Symbolbild">
-                  <figcaption>Foto von <a href="https://unsplash.com/@flipsnack?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Flipsnack</a> auf <a href="https://unsplash.com/photos/a-man-giving-a-presentation-to-a-group-of-people-LUqSTRx3_Ig?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>, mit künstlicher Intelligenz bearbeitet (Krea 3, Prompt: «Can you replace the presenting person with a 20 years old woman?»).</figcaption>
-                </figure>
-              </div>
+              <ul class="key-points">
+                <li class="fragment"><h3>Unsignierte Änderungen</h3><p>Sind für Dich normalerweise nicht sichtbar. Die VF kann die Voransicht beim Speichern-Button aktivieren.</p></li>
+                <li class="fragment"><h3>Soll-Zeitplan und Dokumente</h3><p>Der Soll-Zeitplan ist die Einschätzung der VF und darf der KAND nicht abgegeben werden. Prüfe die Sichtbarkeit der Dokumente.</p></li>
+                <li class="fragment"><h3>Nachteilsausgleich</h3><p>Eine längere IPA-Dauer bei gleicher Stundenzahl ist möglich. Die IPA-Tage müssen entsprechend angepasst sein.</p></li>
+                <li class="fragment"><h3>Signieren</h3><p>Wenn VF und KAND signiert haben, kann grundsätzlich gestartet werden. Darum lohnt sich ein frühes Feedback.</p></li>
+              </ul>
+            </div>
+
+            ---
+
+            <!-- .slide: class="title-layout section-layout no-print" -->
+            # Demonstration<br> der Prüfungsplattform
+
+            <div class="title-content">
+
+              Zuteilung, Valid-Dialog, History und Freigabe
+
             </div>
 
             ---
@@ -653,186 +691,67 @@
             <!-- .slide: class="title-layout section-layout" -->
             <span class="section-number" aria-hidden="true">04</span>
 
-            # Bewertung und weitere Schritte
+            # Aufwand und Austausch
 
             <div class="title-content">
-              Fragen, Anliegen und Diskussion
+
+              Verrechnung, Erfahrungen und nächste Termine
+
             </div>
 
             ---
 
             <!-- .slide: class="content-layout" -->
-            <p class="eyebrow">Bewertung</p>
+            <p class="eyebrow">Aufwand</p>
 
-            ## An einem Beispiel erklärt, wie Kriterien funktionieren.
-
-            <div class="slide-content">
-              <table style="width: 100%; font-size: 0.95em; line-height: 1.15;" class="fragment">
-                <tbody>
-                  <tr>
-                    <th scope="row" style="width: 14%;">A04</th>
-                    <th scope="col">Meetings/Workshops planen und moderieren</th>
-                  </tr>
-                  <tr class="fragment">
-                    <th scope="row">Gütestufe 3</th>
-                    <td>
-                      <ol>
-                        <li>Meetings und Workshops sind geplant (z. B. Ziele, Dauer, Teilnehmende, Ressourcen, Infrastruktur, Budget) und die Notwendigkeit der Teilnehmenden ist begründet.</li>
-                        <li>Alle Teilnehmer werden mit Absichtserklärung (z. B. Zielen, Ablauf, Traktanden, Voraussetzungen, benötigte Hilfsmittel) vorgängig eingeladen.</li>
-                        <li>Die benötigte Infrastruktur (z. B. Raum, Technik) wurde vorbereitet und während der Durchführung professionell bedient (z. B. Vollbildmodus bei Präsentationen, Anpassen der Lichtverhältnisse, angepasste Sprechlautstärke).</li>
-                        <li>Eine auf die Teilnehmer abgestimmte Moderationstechnik wird professionell eingesetzt.</li>
-                      </ol>
-                    </td>
-                  </tr>
-                  <tr class="fragment">
-                    <th scope="row">Gütestufe 2</th>
-                    <td>Drei Punkte sind erfüllt.</td>
-                  </tr>
-                  <tr class="fragment">
-                    <th scope="row">Gütestufe 1</th>
-                    <td>Zwei Punkte sind erfüllt.</td>
-                  </tr>
-                  <tr class="fragment">
-                    <th scope="row">Gütestufe 0</th>
-                    <td>Kein oder ein Punkt ist erfüllt.</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-
-            ---
-
-            <!-- .slide: class="content-layout" -->
-            <p class="eyebrow">Bewertung</p>
-
-            ## Ein Hauptdokument, das auf andere Dokumente verweist.
+            ## Aufwand und Verrechnung.
 
             <div class="slide-content">
               <div class="two-cols">
                 <div>
-                  <h3>Auszug aus Kriterium<br>C02 Struktur und Inhalt</h3>
-                  <blockquote>
-                    <p class="fragment">
-                    1) In einer Projektübersicht sind Zielsetzung, Rahmenbedingungen, Anforderungen, Abgrenzungen, Anspruchsgruppen und Lieferobjekte des Projekts beschrieben.
-                    </p>
-                    <p class="fragment">
-                    2) Die Projektübersicht weist eine logische und kohärente Struktur mit einer nummerierten Gliederung in Haupt- und Unterkapitel auf.<br>[...]
-                    </p>
-                  </blockquote>
-                </div>
-                <div class="document-map fragment" role="group" aria-label="Projektübersicht mit Verweisen auf fünf Lieferobjekte">
-                  <svg class="document-map-links" viewBox="0 0 520 360" aria-hidden="true">
-                    <path d="M260 180 L260 50.4 M260 180 L438.048 139.968 M260 180 L370.032 284.832 M260 180 L149.968 284.832 M260 180 L81.952 139.968" />
-                  </svg>
-                  <figure class="document-map-node" style="--x: 50%; --y: 14%;">
-                    <img src="../lib/assets/icons/education/test.svg" alt="">
-                    <figcaption>Arbeitsjournal.pdf</figcaption>
-                  </figure>
-                  <figure class="document-map-node" style="--x: 84.24%; --y: 38.88%;">
-                    <img src="../lib/assets/icons/education/test.svg" alt="">
-                    <figcaption>Wiki-Seite.html</figcaption>
-                  </figure>
-                  <figure class="document-map-node" style="--x: 71.16%; --y: 79.12%;">
-                    <img src="../lib/assets/icons/education/test.svg" alt="">
-                    <figcaption>Mindmap.jpg</figcaption>
-                  </figure>
-                  <figure class="document-map-node" style="--x: 28.84%; --y: 79.12%;">
-                    <img src="../lib/assets/icons/education/test.svg" alt="">
-                    <figcaption>Rohdaten.csv</figcaption>
-                  </figure>
-                  <figure class="document-map-node" style="--x: 15.76%; --y: 38.88%;">
-                    <img src="../lib/assets/icons/education/test.svg" alt="">
-                    <figcaption>Ausgabedaten.csv</figcaption>
-                  </figure>
-                  <figure class="document-map-node document-map-main">
-                    <img src="../lib/assets/icons/education/book-1.svg" alt="">
-                    <figcaption>Projektübersicht.pdf</figcaption>
-                  </figure>
-                  <div class="document-map-bundle">
-                    <svg class="document-map-brace" viewBox="0 0 520 24" preserveAspectRatio="none" aria-hidden="true">
-                      <path d="M1 1 Q1 12 24 12 H236 Q260 12 260 23 Q260 12 284 12 H496 Q519 12 519 1" />
-                    </svg>
-                    <figure class="document-map-archive">
-                      <img src="../lib/assets/icons/government/archive-box.svg" alt="Nachweise">
-                      <figcaption>Jane-Doe_Beispiel-AG_IPA_Abgabe.zip</figcaption>
-                    </figure>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            ---
-
-            <!-- .slide: class="content-layout" -->
-
-            <p class="eyebrow">Bewertung</p>
-
-            ## Berechnung der IPA-Note
-
-            <div class="slide-content">
-              <dl class="metrics">
-                <div><dt>Ausführung und Resultat der Arbeit</dt><dd class="metric-value">50%</dd><dd>Bewertung der Fachkompetenz (A) sowie des Projektmanagements und des Arbeitsjournals (B)</dd></div>
-                <div><dt>Dokumentation der Lieferobjekte<br></dt><dd class="metric-value">20%</dd><dd>Bewertung der Dokumentation (C)</dd></div>
-                <div><dt>Präsentation und Fachgespräch</dt><dd class="metric-value">30%</dd><dd>Bewertung der Präsentation (D) und des Fachgesprächs (E)</dd></div>
-              </dl>
-            </div>
-
-            ---
-
-            <!-- .slide: class="content-layout" -->
-            <p class="eyebrow">Allgemein</p>
-
-            ## Die IPA ist vorbei. Wie geht's weiter?
-
-            <div class="slide-content">
-              <div class="image-text">
-                <div>
                   <ul>
-                    <li>Die Note ist <strong>geheim</strong>, bis sie durch die Notenkonferenz und den Chefexperten festgesetzt wurde.</li>
-                    <li class="fragment"><strong>Ende Juni</strong> erhält die KAND das Resultat Deines Qualifikationsverfahrens per Post.</li>
-                    <li class="fragment"><strong>Möchtest Du uns als Prüfungsexperte ab QV 2028 unterstützen?</strong> Melde Dich bei uns. Weitere Informationen sind auf <a href="https://pk21.ch">pk21.ch</a> abrufbar.</li>
+                    <li>Pro IPA sind <strong>maximal 2 Stunden</strong> eingeplant.</li>
+                    <li class="fragment">Den HEX früh einbeziehen. Er ist für die Bewertung verantwortlich.</li>
+                    <li class="fragment">Workshops: 1 Stunde am Tag des Workshops, der Rest während der Validierung.</li>
                   </ul>
                 </div>
-                <figure style="width: 400px; max-width: 100%;">
-                  <img src="./assets/future.jpg" width="768" height="432" style="height: 400px; margin-block-start: -1rem" alt="Symbolbild">
-                  <figcaption>Foto von <a href="https://unsplash.com/@vmotionpics?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Vishal Mehta</a> auf <a href="https://unsplash.com/photos/silhouette-of-man-on-top-of-mountain-SADByE9u66o?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a></figcaption>
-                </figure>
+                <div class="fragment">
+                  <h3>Wenn es doch mehr wird</h3>
+                  <p>Mitteilung im Valid-Dialog an die CEX und bis zum Abschluss wiederholen:</p>
+                  <blockquote>
+                    <p>«Hallo, die VF XY braucht weitere Unterstützung, um gute Voraussetzungen für die KAND XY zu schaffen. Ich rechne mit einer Stunde Mehraufwand. Ohne Gegenbericht nehme ich an, dass dies in Ordnung geht.»</p>
+                  </blockquote>
+                </div>
               </div>
             </div>
 
             ---
 
             <!-- .slide: class="content-layout" -->
-            <p class="eyebrow">Allgemein</p>
+            <p class="eyebrow">Austausch</p>
 
-            ## Wie viel Aufwand habe ich?
+            ## Was wir aus der Mediamatik mitnehmen.
 
             <div class="slide-content">
-              <table style="width: 86%; font-size: 0.9em; line-height: 1.05;">
-                <colgroup>
-                  <col style="width: 82%;">
-                  <col style="width: 18%;">
-                </colgroup>
-                <thead>
-                  <tr>
-                    <th scope="col">Aufgabe</th>
-                    <th scope="col" style="text-align: right;">Aufwand</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr style="background: #edf0f2;"><td>Diese Informationsveranstaltung</td><td style="text-align: right;"><strong>2 Std.</strong></td></tr>
-                  <tr><td>Projektidee, Zeitplanung</td><td style="text-align: right;"><strong>2 Std.</strong></td></tr>
-                  <tr style="background: #edf0f2;"><td>Dokumente lesen</td><td style="text-align: right;"><strong>2 Std.</strong></td></tr>
-                  <tr><td>Eingabe der detaillierten Aufgabenstellung</td><td style="text-align: right;"><strong>8 Std.</strong></td></tr>
-                  <tr style="background: #edf0f2;"><td>Mitarbeit bei der Validierung</td><td style="text-align: right;"><strong>2 Std.</strong></td></tr>
-                  <tr><td>Erstbesuch</td><td style="text-align: right;"><strong>1 Std.</strong></td></tr>
-                  <tr style="background: #edf0f2;"><td>Zwischenbesuch</td><td style="text-align: right;"><strong>1 Std.</strong></td></tr>
-                  <tr><td>Bericht lesen, Bewertung eingeben, Fachfragen vorschlagen</td><td style="text-align: right;"><strong>4 Std.</strong></td></tr>
-                  <tr style="background: #edf0f2;"><td>Präsentation, Fachgespräch und Notenvorschlag</td><td style="text-align: right;"><strong>3 Std.</strong></td></tr>
-                  <tr><td>Verschiedenes (Beobachtung, ...)</td><td style="text-align: right;"><strong>2 Std.</strong></td></tr>
-                </tbody>
-              </table>
-              <p style="margin-block-start: -1rem; color: #008de5; font-size: 1.15em; font-weight: bold; text-align: right;">Total ca. 27 Stunden</p>
+              <div class="two-cols">
+                <div>
+                  <h3>Was sich bewährt hat</h3>
+                  <ul>
+                    <li>Telefonieren hilft und spart Zeit.</li>
+                    <li>Workshops bringen die Aufgaben früh auf 80%.</li>
+                    <li>Schlussendlich geht es immer.</li>
+                  </ul>
+                </div>
+                <div class="fragment">
+                  <h3>Was wir anders machen</h3>
+                  <ul>
+                    <li>Bei fehlender Reaktion auch in der History nachschauen.</li>
+                    <li>Früher an die CEX oder die Chefexpertin Validierung eskalieren.</li>
+                    <li>Den eigenen Zeitaufwand im Griff behalten.</li>
+                  </ul>
+                </div>
+              </div>
+              <aside class="callout fragment">Was sind Deine Fragen und Bedenken für das erste EDB-QV?</aside>
             </div>
 
             ---
@@ -840,30 +759,30 @@
             <!-- .slide: class="content-layout" -->
             <p class="eyebrow">Termine</p>
 
-            ## Nächste Termine
+            ## Nächste Termine.
 
             <div class="slide-content">
               <ul class="key-points">
-                <li><h3>ab 25. November 2026</h3><p>Registrierung auf der Prüfungsplattform</p></li>
-                <li><h3>bis 31. Dezember 2026</h3><p>Eingabe der Grobplanung</p></li>
-                <li><h3>Januar/Februar 2027</h3><p>Workshop: Erarbeitung der detaillierten Aufgabenstellung</p></li>
-                <li><h3>ab Februar bis Mai 2027</h3><p>Durchführung der Projektarbeit</p></li>
+                <li><h3>bis 31. Dezember 2026</h3><p>VF und KAND erfassen die Grobplanung in PkOrg.</p></li>
+                <li><h3>Januar/Februar 2027</h3><p>Valid-Workshops zur detaillierten Aufgabenstellung</p></li>
+                <li><h3>ab Mitte Januar 2027</h3><p>Validierung, jeweils ab 1 Monat vor dem IPA-Start</p></li>
+                <li><h3>Februar bis April 2027</h3><p>Freigaben, jeweils 3 bis 5 Tage vor dem IPA-Start</p></li>
               </ul>
             </div>
 
             ---
 
             <!-- .slide: class="title-layout closing-layout" -->
-            # Deine Fragen?<br>Viel Erfolg im QV27!
+            # Deine Fragen?<br>Vielen Dank für Deinen Einsatz!
 
             <div class="title-content">
-              <p>Wir freuen uns auf eine tolle Zusammenarbeit.<br>Kontakt zu Robin Bühler: <a href="mailto:robin.buehler@pk21.ch">robin.buehler@pk21.ch</a> oder <a href="tel:+41445200699">+41 44 520 06 99</a></p>
+              <p>Wir suchen weitere Prüfungs- und Validierungsexpert/innen. Kennst Du jemanden? Melde Dich bei uns.<br>Kontakt: Barbara Bisko, Chefexpertin Validierung EDB</p>
               <a class="contact-link" href="https://pk21.ch">pk21.ch</a>
             </div>
           </textarea>
         </section>
         <footer>
-          <div>PK21 EDB: Infoveranstaltung für verantwortliche Fachkräfte am 18.11.2026</div>
+          <div>PK21 EDB: Valid-Kick-off für Validierungsexpert/innen QV 2027</div>
           <a href="https://pk21.ch">pk21.ch</a>
         </footer>
       </main>
